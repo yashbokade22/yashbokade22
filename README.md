@@ -14,13 +14,13 @@
 
 <!-- Interactive Social & Profile Badges -->
 <div align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank">
+  <a href="https://www.linkedin.com/in/yashbokade23" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://learn.microsoft.com/en-us/users/yashbokade-8036/" target="_blank">
     <img src="https://img.shields.io/badge/Microsoft_Learn-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Learn" />
   </a>
-  <a href="mailto:YOUR-EMAIL@example.com">
+  <a href="mailto:bokadeyash22@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=yashbokade22&style=for-the-badge&color=6366F1&label=PROFILE+VIEWS" alt="Profile Views" />
@@ -92,7 +92,7 @@ I'm an engineering student and builder based in Pune, India, focused on **softwa
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashbokade22&bg_color=0D1117&color=38BDF8&line=6366F1&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=yashbokade22&bg_color=0D1117&color=38BDF8&line=6366F1&point=FFFFFF&area=true&hide_border=true" width="95%" alt="Activity Graph" />
 </div>
 
 ---
